@@ -150,12 +150,3 @@ Running the script produces:
 - Refactor the script into reusable functions
 - Remove the Colab-specific code so the script runs anywhere
 
-## Author
-
-**Your Name**
-Online Internship Project
-[Your Email / LinkedIn / GitHub]
-
----
-
-*If you found this project useful, feel free to give it a star!*
